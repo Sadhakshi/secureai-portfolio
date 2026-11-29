@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Portfolio | Your Name</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7faff;
+      color: #172b4d;
+      line-height: 1.7;
+    }
+
+    header {
+      background: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5edf7;
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      color: #1769aa;
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #344563;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #1769aa;
+    }
+
+    .hero {
+      padding: 100px 8%;
+      background: linear-gradient(120deg, #eaf4ff, #ffffff);
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: #1769aa;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #52647c;
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #1769aa;
+      color: white;
+      padding: 11px 22px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    section h2 {
+      font-size: 29px;
+      margin-bottom: 20px;
+      color: #173b65;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border: 1px solid #e5edf7;
+      border-radius: 12px;
+      margin: 18px 0;
+      box-shadow: 0 4px 15px rgba(30, 70, 120, 0.04);
+    }
+
+    .card h3 {
+      color: #1769aa;
+      margin-bottom: 10px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills span {
+      background: #e7f2ff;
+      color: #1769aa;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    a {
+      color: #1769aa;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #eaf2fb;
+      color: #52647c;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Cyber Portfolio</div>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Hello, I'm <span>Your Name</span></h1>
+
+    <p>
+      Cybersecurity postgraduate student interested in
+      application security, AI security, biometric authentication
+      and information protection.
+    </p>
+
+    <a class="button" href="#projects">Explore My Project</a>
+    <a class="button" href="#contact">Contact Me</a>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+
+    <div class="card">
+      <p>
+        I am a Master of Cyber Security student at RMIT University,
+        developing practical knowledge in cybersecurity, application
+        security, secure authentication and AI security.
+
+        This portfolio documents my academic projects, technical
+        contributions, learning and practical experience.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Project</h2>
+
+    <div class="card">
+      <h3>SecureAI — Biometric Security</h3>
+
+      <p>
+        An academic project exploring secure biometric authentication,
+        application security, access control and AI/ML pipeline security.
+      </p>
+
+      <p><strong>Project areas:</strong></p>
+      <ul>
+        <li>Biometric authentication and mobile security</li>
+        <li>Application security architecture</li>
+        <li>AI model memorisation and data leakage defence</li>
+        <li>Security testing and documentation</li>
+      </ul>
+
+      <p>
+        <strong>Project repository:</strong>
+        <a href="https://github.com/choudharyprafful/Biometric-Authentication"
+           target="_blank" rel="noopener noreferrer">
+          View SecureAI on GitHub
+        </a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>My Contribution — AI Memorisation & Leakage Defence</h3>
+
+      <p>
+        Developed a Python proof of concept to explore how repeated
+        information in synthetic training data can affect model
+        memorisation and potential information leakage.
+      </p>
+
+      <p>
+        The work explored duplicate-data reduction and compared
+        model behaviour before and after that change.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>My Contribution — iOS Biometric Security</h3>
+
+      <p>
+        Contributed to the iOS application and its biometric
+        authentication testing. Documented an unresolved Face ID
+        integration issue as part of the project limitations.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills & Tools</h2>
+
+    <div class="card">
+      <div class="skills">
+        <span>Python</span>
+        <span>Cybersecurity</span>
+        <span>Application Security</span>
+        <span>AI Security</span>
+        <span>Biometric Authentication</span>
+        <span>GitHub</span>
+        <span>Linux</span>
+        <span>React</span>
+        <span>Security Testing</span>
+        <span>Technical Documentation</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card">
+      <p>
+        Interested in cybersecurity opportunities, internships
+        and collaborative projects.
+      </p>
+
+      <p>
+        GitHub:
+        <a href="https://github.com/YOUR-GITHUB-USERNAME"
+           target="_blank" rel="noopener noreferrer">
+          Visit my GitHub
+        </a>
+      </p>
+
+      <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
+           target="_blank" rel="noopener noreferrer">
+          Visit my LinkedIn
+        </a>
+      </p>
+
+      <p>Email: YOUR-EMAIL</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Cybersecurity Portfolio | Built with HTML and CSS</p>
+  </footer>
+
+</body>
+</html>
