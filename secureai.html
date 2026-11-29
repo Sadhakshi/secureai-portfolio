@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureAI | Cybersecurity Case Study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SecureAI Case Study</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#contributions">Contributions</a>
+    <a href="#results">Results</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <span class="tag">INDUSTRY CAPSTONE PROJECT</span>
+
+  <h1>SecureAI — <span>Biometric Security</span></h1>
+
+  <p>
+    AI-Powered Application Security Architecture exploring
+    biometric authentication, secure application development,
+    privacy protection and AI model security.
+  </p>
+
+  <div class="skills">
+    <span>Application Security</span>
+    <span>AI Security</span>
+    <span>Mobile Security</span>
+    <span>Privacy & Governance</span>
+  </div>
+
+  <br>
+
+  <a class="button" href="#contributions">
+    Explore My Contributions
+  </a>
+
+  <a class="button secondary" href="index.html">
+    Back to Portfolio
+  </a>
+</div>
+
+<section id="overview">
+  <h2>01. Project Overview</h2>
+
+  <div class="card">
+    <h3>Project Background</h3>
+
+    <p>
+      SecureAI is an academic industry project exploring
+      secure biometric authentication and AI-powered
+      application security architecture.
+    </p>
+
+    <p>
+      The project combines technical security controls
+      with privacy, ethics and governance considerations
+      to address risks associated with sensitive information.
+    </p>
+
+    <p><strong>Project type:</strong> Collaborative industry capstone</p>
+    <p><strong>Role:</strong> Technical security team contributor</p>
+    <p><strong>Year:</strong> 2026</p>
+  </div>
+
+  <div class="card">
+    <h3>Problem Statement</h3>
+
+    <p>
+      Applications processing biometric and personal information
+      face security challenges involving unauthorised access,
+      sensitive data exposure, insecure authentication and
+      potential AI training-data leakage.
+    </p>
+
+    <h3>Project Objectives</h3>
+
+    <ul>
+      <li>Explore secure biometric authentication.</li>
+      <li>Protect sensitive application data.</li>
+      <li>Investigate AI model memorisation risks.</li>
+      <li>Evaluate mobile application security.</li>
+      <li>Integrate security checks into development workflows.</li>
+      <li>Consider privacy and responsible AI governance.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="architecture">
+  <h2>02. System Architecture</h2>
+
+  <div class="card">
+    <h3>High-Level Application Architecture</h3>
+
+    <p>
+      A conceptual representation of the team's application
+      architecture and supporting security components.
+    </p>
+
+    <svg viewBox="0 0 760 510"
+         width="100%"
+         xmlns="http://www.w3.org/2000/svg">
+
+      <defs>
+        <marker id="arrow"
+                markerWidth="10"
+                markerHeight="10"
+                refX="8"
+                refY="3"
+                orient="auto">
+          <path d="M0,0 L0,6 L9,3 Z" fill="#64748b"/>
+        </marker>
+      </defs>
+
+      <rect width="760" height="510"
+            rx="16" fill="#f8fafc"/>
+
+      <g font-family="Arial" text-anchor="middle">
+
+        <rect x="280" y="20" width="200" height="55"
+              rx="10" fill="#2563eb"/>
+
+        <text x="380" y="53" fill="white"
+              font-size="17">Application Users</text>
+
+        <rect x="80" y="115" width="250" height="65"
+              rx="10" fill="#dbeafe" stroke="#2563eb"/>
+
+        <text x="205" y="142" font-size="17"
+              fill="#1e3a8a">Web Application</text>
+
+        <text x="205" y="163" font-size="13"
+              fill="#475569">React</text>
+
+        <rect x="430" y="115" width="250" height="65"
+              rx="10" fill="#dbeafe" stroke="#2563eb"/>
+
+        <text x="555" y="142" font-size="17"
+              fill="#1e3a8a">Mobile Application</text>
+
+        <text x="555" y="163" font-size="13"
+              fill="#475569">iOS / Android</text>
+
+        <rect x="230" y="225" width="300" height="75"
+              rx="10" fill="#2563eb"/>
+
+        <text x="380" y="255" font-size="18"
+              fill="white">Application API</text>
+
+        <text x="380" y="278" font-size="13"
+              fill="white">Authentication and Access Control</text>
+
+        <rect x="60" y="355" width="200" height="70"
+              rx="10" fill="#dcfce7" stroke="#16a34a"/>
+
+        <text x="160" y="383" font-size="16"
+              fill="#166534">Database</text>
+
+        <text x="160" y="405" font-size="13"
+              fill="#475569">PostgreSQL</text>
+
+        <rect x="280" y="355" width="200" height="70"
+              rx="10" fill="#dcfce7" stroke="#16a34a"/>
+
+        <text x="380" y="383" font-size="16"
+              fill="#166534">Security Controls</text>
+
+        <text x="380" y="405" font-size="13"
+              fill="#475569">Encryption / Logging</text>
+
+        <rect x="500" y="355" width="200" height="70"
+              rx="10" fill="#f3e8ff" stroke="#9333ea"/>
+
+        <text x="600" y="383" font-size="16"
+              fill="#6b21a8">AI Security PoC</text>
+
+        <text x="600" y="405" font-size="13"
+              fill="#475569">Standalone Python Model</text>
+
+        <g stroke="#64748b" stroke-width="2"
+           fill="none" marker-end="url(#arrow)">
+
+          <path d="M380 75 V95 H205 V115"/>
+          <path d="M380 75 V95 H555 V115"/>
+
+          <path d="M205 180 V202 H380 V225"/>
+          <path d="M555 180 V202 H380 V225"/>
+
+          <path d="M380 300 V330 H160 V355"/>
+          <path d="M380 300 V355"/>
+
+        </g>
+
+        <text x="380" y="475" font-size="14"
+              fill="#64748b">
+          Conceptual Architecture — Team Project
+        </text>
+
+      </g>
+    </svg>
+
+    <p>
+      The AI security proof of concept is shown separately
+      because it explores training-data security independently
+      of the application's authentication workflow.
+    </p>
+  </div>
+</section>
+
+<section id="contributions">
+  <h2>03. My Technical Contributions</h2>
+
+  <div class="card">
+    <span class="tag">PYTHON / AI SECURITY</span>
+
+    <h3>AI Memorisation and Leakage Defence</h3>
+
+    <p>
+      Developed a Python-based proof of concept to investigate
+      how repeated information in synthetic training data
+      can influence model memorisation.
+    </p>
+
+    <h3>Implementation Approach</h3>
+
+    <ul>
+      <li>Prepared synthetic training records.</li>
+      <li>Explored n-gram language modelling.</li>
+      <li>Investigated repeated artificial training patterns.</li>
+      <li>Applied training-data deduplication.</li>
+      <li>Compared model behaviour before and after mitigation.</li>
+      <li>Documented security implications and limitations.</li>
+    </ul>
+
+    <p>
+      <strong>Security objective:</strong>
+      Understand potential information leakage and evaluate
+      basic data-preprocessing controls.
+    </p>
+
+    <p>
+      <strong>Limitation:</strong>
+      Deduplication alone does not guarantee protection
+      against AI model memorisation or information leakage.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">MOBILE APPLICATION SECURITY</span>
+
+    <h3>iOS Biometric Authentication</h3>
+
+    <p>
+      Contributed to iOS application development,
+      integration and functional testing.
+    </p>
+
+    <ul>
+      <li>Worked with mobile application components.</li>
+      <li>Explored biometric authentication integration.</li>
+      <li>Tested application functionality on an iOS device.</li>
+      <li>Investigated Face ID integration issues.</li>
+      <li>Documented technical findings and limitations.</li>
+    </ul>
+
+    <p>
+      <strong>Testing outcome:</strong>
+      Face ID integration remained unresolved during testing
+      and was identified as an area requiring further work.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag">APPLICATION SECURITY / DEVSECOPS</span>
+
+    <h3>Collaborative Security Engineering</h3>
+
+    <p>
+      Contributed to a collaborative development environment
+      involving application security and security-focused
+      development practices.
+    </p>
+
+    <ul>
+      <li>GitHub version control and collaboration.</li>
+      <li>Static application security testing with Semgrep.</li>
+      <li>Security findings review and documentation.</li>
+      <li>Exposure to CI/CD security workflows.</li>
+      <li>Application encryption and security logging concepts.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="technologies">
+  <h2>04. Technology Stack</h2>
+
+  <div class="card">
+    <h3>Programming and Development</h3>
+
+    <div class="skills">
+      <span>Python</span>
+      <span>JavaScript</span>
+      <span>TypeScript</span>
+      <span>React</span>
+      <span>Node.js</span>
+      <span>Express</span>
+      <span>PostgreSQL</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Security Technologies</h3>
+
+    <div class="skills">
+      <span>Semgrep</span>
+      <span>SAST</span>
+      <span>AES-256-GCM</span>
+      <span>Biometric Authentication</span>
+      <span>Access Control</span>
+      <span>Security Logging</span>
+      <span>Data Deduplication</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Development Tools</h3>
+
+    <div class="skills">
+      <span>Git</span>
+      <span>GitHub</span>
+      <span>GitHub Actions</span>
+      <span>VS Code</span>
+      <span>iOS</span>
+      <span>React Native</span>
+    </div>
+  </div>
+
+  <p>
+    Technologies listed include tools used across the team
+    project and my individual contributions.
+  </p>
+</section>
+
+<section id="governance">
+  <h2>05. Privacy, Risk and Governance</h2>
+
+  <div class="card">
+    <p>
+      The wider project considered technical security alongside
+      responsible data handling and governance requirements.
+    </p>
+
+    <ul>
+      <li>Privacy and consent management.</li>
+      <li>Biometric information protection.</li>
+      <li>Security risk assessment.</li>
+      <li>Data classification and retention.</li>
+      <li>Responsible AI development.</li>
+      <li>Security documentation.</li>
+    </ul>
+
+    <p>
+      These considerations highlight the importance of combining
+      technical security controls with organisational policies
+      and responsible information management.
+    </p>
+  </div>
+</section>
+
+<section id="results">
+  <h2>06. Testing and Results</h2>
+
+  <div class="card">
+    <h3>AI Security Experiment</h3>
+
+    <p>
+      Compared model behaviour using synthetic training data
+      before and after applying deduplication.
+    </p>
+
+    <p>
+      Detailed experimental outputs and supporting evidence
+      will be added following verification.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Mobile Application Testing</h3>
+
+    <p>
+      Conducted iOS application testing and identified an
+      unresolved Face ID integration issue.
+    </p>
+
+    <p>
+      Further validation is required before biometric
+      authentication can be considered fully functional.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Project Limitations</h3>
+
+    <ul>
+      <li>Academic proof-of-concept environment.</li>
+      <li>Limited synthetic AI training data.</li>
+      <li>Unresolved iOS biometric integration issue.</li>
+      <li>Further security validation required.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="learning">
+  <h2>07. Key Learning Outcomes</h2>
+
+  <div class="card">
+    <ul>
+      <li>Understanding secure application architecture.</li>
+      <li>Investigating AI-related information security risks.</li>
+      <li>Understanding biometric authentication challenges.</li>
+      <li>Applying security-focused development practices.</li>
+      <li>Collaborating through GitHub and version control.</li>
+      <li>Communicating technical findings and limitations.</li>
+      <li>Understanding privacy and governance considerations.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="disclaimer">
+  <h2>08. Project Attribution</h2>
+
+  <div class="card">
+    <p>
+      SecureAI was developed as a collaborative academic
+      industry project. This portfolio describes my individual
+      contributions alongside the wider team's work.
+    </p>
+
+    <p>
+      The architecture diagram is a conceptual illustration.
+      This case study does not claim production readiness
+      or independently verified security compliance.
+    </p>
+  </div>
+
+  <a class="button" href="index.html">
+    Return to Portfolio
+  </a>
+</section>
+
+<footer>
+  <p>SecureAI | Cybersecurity Project Case Study</p>
+  <p>Application Security · AI Security · Mobile Security</p>
+</footer>
+
+</body>
+</html>
