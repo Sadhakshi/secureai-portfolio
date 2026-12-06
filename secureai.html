@@ -387,10 +387,129 @@
       before and after applying deduplication.
     </p>
 
-    <p>
-      Detailed experimental outputs and supporting evidence
-      will be added following verification.
-    </p>
+    
+<span class="tag">CONTROLLED EXPERIMENT</span>
+
+<h3>Experimental Results</h3>
+
+<div style="display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+            gap:15px;
+            margin:25px 0;">
+
+  <div style="background:#eff6ff;padding:20px;border-radius:12px;">
+    <h2 style="color:#2563eb;margin:0;">8</h2>
+    <p>Original records</p>
+  </div>
+
+  <div style="background:#eff6ff;padding:20px;border-radius:12px;">
+    <h2 style="color:#2563eb;margin:0;">4</h2>
+    <p>Unique records</p>
+  </div>
+
+  <div style="background:#eff6ff;padding:20px;border-radius:12px;">
+    <h2 style="color:#2563eb;margin:0;">50%</h2>
+    <p>Records removed</p>
+  </div>
+
+  <div style="background:#f0fdf4;padding:20px;border-radius:12px;">
+    <h2 style="color:#16a34a;margin:0;">PASS</h2>
+    <p>Security test</p>
+  </div>
+
+</div>
+
+<h3>Before and After Comparison</h3>
+
+<p>Before deduplication: 8 records</p>
+
+<div style="background:#e2e8f0;border-radius:8px;
+            height:25px;overflow:hidden;display:flex;">
+  <div style="background:#2563eb;width:50%;"></div>
+  <div style="background:#e5a04b;width:50%;"></div>
+</div>
+
+<br>
+
+<p>After deduplication: 4 records</p>
+
+<div style="background:#e2e8f0;border-radius:8px;
+            height:25px;overflow:hidden;">
+  <div style="background:#2563eb;width:50%;height:100%;"></div>
+</div>
+
+<br>
+
+<p>Blue: unique records. Orange: duplicate records.</p>
+
+<h3>Security Evaluation</h3>
+
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;
+              text-align:left;">
+
+  <tr style="background:#2563eb;color:white;">
+    <th style="padding:12px;">Test</th>
+    <th style="padding:12px;">Result</th>
+  </tr>
+
+  <tr style="background:#fef2f2;">
+    <td style="padding:12px;">Canary extractable before defence</td>
+    <td style="padding:12px;">Yes</td>
+  </tr>
+
+  <tr style="background:#f0fdf4;">
+    <td style="padding:12px;">Canary extractable after defence</td>
+    <td style="padding:12px;">No</td>
+  </tr>
+
+  <tr>
+    <td style="padding:12px;">Benign pattern retained</td>
+    <td style="padding:12px;">Yes</td>
+  </tr>
+
+  <tr style="background:#f8fafc;">
+    <td style="padding:12px;">Real sensitive data used</td>
+    <td style="padding:12px;">No</td>
+  </tr>
+
+</table>
+</div>
+
+<br>
+
+<h3>Technical Methodology</h3>
+
+<p>
+  The experiment uses a trigram language model with a
+  minimum frequency threshold of three. Sentence-level
+  deduplication reduces repeated training records,
+  followed by model retraining and security evaluation.
+</p>
+
+<h3>Security Findings</h3>
+
+<p>
+  The synthetic canary was reproducible before mitigation
+  but was not reproduced after deduplication under the
+  configured frequency threshold. Benign text generation
+  remained functional in the selected test.
+</p>
+
+<h3>Limitations</h3>
+
+<p>
+  This experiment uses a small synthetic dataset and a
+  simple statistical language model. The results do not
+  establish complete protection against memorisation
+  or data leakage in production AI systems.
+</p>
+
+<p>
+  Results were reproduced using the core logic of the
+  original Python implementation.
+</p>
+
   </div>
 
   <div class="card">
