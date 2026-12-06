@@ -1,0 +1,257 @@
+
+// ==========================================
+// SADHAKSHI BALAJI | CYBERSECURITY PORTFOLIO
+// ==========================================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  // LIGHT AND DARK MODE
+
+  const themeToggle = document.getElementById("theme-toggle");
+
+  let savedTheme;
+
+  try {
+    savedTheme = localStorage.getItem("portfolio-theme");
+  } catch {
+    savedTheme = null;
+  }
+
+  const preferredTheme = savedTheme ||
+    (window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light");
+
+  function applyTheme(theme) {
+
+    const isDark = theme === "dark";
+
+    document.body.classList.toggle("dark-mode", isDark);
+
+    if (themeToggle) {
+      themeToggle.textContent = isDark ? "☀" : "☾";
+
+      themeToggle.setAttribute(
+        "aria-label",
+        isDark
+          ? "Switch to light mode"
+          : "Switch to dark mode"
+      );
+
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+    }
+
+    try {
+      localStorage.setItem("portfolio-theme", theme);
+    } catch {
+      // Theme remains functional without local storage.
+    }
+
+  }
+
+  applyTheme(preferredTheme);
+
+  themeToggle?.addEventListener("click", () => {
+
+    const isDark =
+      document.body.classList.contains("dark-mode");
+
+    applyTheme(isDark ? "light" : "dark");
+
+  });
+
+
+  // MOBILE NAVIGATION
+
+  const menuToggle = document.getElementById("menu-toggle");
+  const navigation = document.getElementById("navigation");
+
+  function setMenu(open) {
+
+    navigation?.classList.toggle("active", open);
+
+    if (menuToggle) {
+
+      menuToggle.textContent = open ? "✕" : "☰";
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        String(open)
+      );
+
+      menuToggle.setAttribute(
+        "aria-label",
+        open ? "Close navigation" : "Open navigation"
+      );
+
+      menuToggle.setAttribute(
+        "aria-controls",
+        "navigation"
+      );
+
+    }
+
+  }
+
+  setMenu(false);
+
+  menuToggle?.addEventListener("click", () => {
+
+    const isOpen = navigation?.classList.contains("active");
+
+    setMenu(!isOpen);
+
+  });
+
+  navigation?.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+      setMenu(false);
+    });
+
+  });
+
+  document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape" &&
+        navigation?.classList.contains("active")) {
+
+      setMenu(false);
+      menuToggle?.focus();
+
+    }
+
+  });
+
+  document.addEventListener("click", event => {
+
+    if (!navigation?.contains(event.target) &&
+        !menuToggle?.contains(event.target)) {
+
+      setMenu(false);
+
+    }
+
+  });
+
+  window.addEventListener("resize", () => {
+
+    if (window.innerWidth > 760) {
+      setMenu(false);
+    }
+
+  });
+
+
+  // SCROLL REVEAL ANIMATIONS
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (!reducedMotion && "IntersectionObserver" in window) {
+
+    const revealElements = document.querySelectorAll(
+      ".section-heading, .about-content, .focus-card, " +
+      ".featured-project, .project-card, " +
+      ".skill-card, .education-card"
+    );
+
+    const revealObserver = new IntersectionObserver(
+      entries => {
+
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+
+            entry.target.animate(
+              [
+                {
+                  opacity: 0,
+                  transform: "translateY(18px)"
+                },
+                {
+                  opacity: 1,
+                  transform: "translateY(0)"
+                }
+              ],
+              {
+                duration: 550,
+                easing: "ease-out"
+              }
+            );
+
+            revealObserver.unobserve(entry.target);
+
+          }
+
+        });
+
+      },
+      { threshold: 0.1 }
+    );
+
+    revealElements.forEach(element => {
+      revealObserver.observe(element);
+    });
+
+  }
+
+
+  // ACTIVE NAVIGATION SECTION
+
+  const sections = document.querySelectorAll(
+    "main section[id]"
+  );
+
+  const navLinks = document.querySelectorAll(
+    "#navigation a"
+  );
+
+  function updateActiveSection() {
+
+    let currentSection = "home";
+
+    sections.forEach(section => {
+
+      const top = section.getBoundingClientRect().top;
+
+      if (top <= 150) {
+        currentSection = section.id;
+      }
+
+    });
+
+    navLinks.forEach(link => {
+
+      const active =
+        link.getAttribute("href") === "#" + currentSection;
+
+      if (active) {
+
+        link.setAttribute("aria-current", "location");
+
+        if (!link.classList.contains("nav-contact")) {
+          link.style.color = "var(--primary)";
+        }
+
+      } else {
+
+        link.removeAttribute("aria-current");
+        link.style.color = "";
+
+      }
+
+    });
+
+  }
+
+  window.addEventListener(
+    "scroll",
+    updateActiveSection,
+    { passive: true }
+  );
+
+  updateActiveSection();
+
+});
