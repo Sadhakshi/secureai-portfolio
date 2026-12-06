@@ -1031,3 +1031,28 @@ body.dark-mode nav .nav-contact {
     transition: none !important;
   }
 }
+
+
+/* RECRUITER-FOCUSED SPACING */
+
+@media (min-width: 1001px) {
+
+  .hero {
+    min-height: 600px;
+    padding: 65px 8%;
+  }
+
+  .hero-visual {
+    max-width: 400px;
+  }
+
+  .section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+}
