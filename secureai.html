@@ -616,6 +616,97 @@
 
   </div>
 
+
+<div class="card">
+
+  <h3>DevSecOps & Automated Security Testing</h3>
+
+  <p>
+    The SecureAI team integrated automated security
+    and software quality checks into GitHub Actions
+    to support secure software development.
+  </p>
+
+  <h4>Continuous Integration Pipeline</h4>
+
+  <ul>
+    <li>Semgrep Static Application Security Testing (SAST)</li>
+    <li>Dependency vulnerability auditing</li>
+    <li>TypeScript type checking</li>
+    <li>Concurrency and application security testing</li>
+    <li>OWASP ZAP Dynamic Application Security Testing (DAST)</li>
+  </ul>
+
+  <h4>Verified Semgrep Scan Results</h4>
+
+  <div style="display:grid;
+              grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+              gap:15px;
+              margin:25px 0;">
+
+    <div style="background:#eff6ff;padding:20px;border-radius:12px;">
+      <h2 style="color:#2563eb;margin:0;">514</h2>
+      <p>Files scanned</p>
+    </div>
+
+    <div style="background:#eff6ff;padding:20px;border-radius:12px;">
+      <h2 style="color:#2563eb;margin:0;">279</h2>
+      <p>Rules executed</p>
+    </div>
+
+    <div style="background:#f0fdf4;padding:20px;border-radius:12px;">
+      <h2 style="color:#16a34a;margin:0;">0</h2>
+      <p>Security findings</p>
+    </div>
+
+    <div style="background:#f0fdf4;padding:20px;border-radius:12px;">
+      <h2 style="color:#16a34a;margin:0;">0</h2>
+      <p>Blocking findings</p>
+    </div>
+
+  </div>
+
+  <h4>CI Workflow Validation</h4>
+
+  <p>
+    GitHub Actions workflow #166 completed successfully
+    in 8 minutes and 5 seconds, with all four jobs
+    reporting successful completion.
+  </p>
+
+  <img src="devsecops-pipeline.png"
+       alt="SecureAI GitHub Actions security pipeline"
+       loading="lazy"
+       style="width:100%;
+              border:1px solid #dbeafe;
+              border-radius:12px;
+              margin:20px 0;">
+
+  <p style="font-size:14px;color:#64748b;">
+    Figure 4: Successful execution of the SecureAI
+    team's automated security testing pipeline.
+  </p>
+
+  <h4>Security Testing Limitations</h4>
+
+  <p>
+    Semgrep reported zero findings across 514 scanned
+    files using 279 executed rules, with approximately
+    99.9% of lines parsed. Two oversized files were
+    skipped. These results do not guarantee the
+    absence of all security vulnerabilities.
+  </p>
+
+  <h4>Technologies Used</h4>
+
+  <p>
+    Semgrep, GitHub Actions, OWASP ZAP, TypeScript,
+    pnpm, SAST, DAST and DevSecOps.
+  </p>
+
+</div>
+
+
   <div class="card">
     <h3>Project Limitations</h3>
 
